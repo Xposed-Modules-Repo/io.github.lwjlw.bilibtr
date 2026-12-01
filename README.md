@@ -1,7 +1,7 @@
 # BiliBTR
 
-**Multi-CDN playback accelerator for the official Bilibili Android client.**
-**为哔哩哔哩官方安卓客户端提供多 CDN 并发加速的 LSPosed 模块。**
+**Multi-CDN playback accelerator for the official Bilibili Android client. It mainly addresses stuttering when watching Bilibili videos from overseas.**
+**为哔哩哔哩官方安卓客户端提供多 CDN 并发加速的 LSPosed 模块。主要解决境外用户观看B站视频的卡顿问题。**
 
 [Download](https://github.com/Xposed-Modules-Repo/io.github.lwjlw.bilibtr/releases) · [Source](https://github.com/lwjlw/io.github.lwjlw.bilibtr) · [Issues](https://github.com/lwjlw/io.github.lwjlw.bilibtr/issues)
 
